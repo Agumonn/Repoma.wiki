@@ -53,7 +53,7 @@ Antilla on opinnot loppusuoralla. Kasassa 220 op ja Antti on töissä it-firmass
 
 Antti on asiakas hän haluaa tutkinto lappusensa
 
-
+[Profiilikuvaukset](https://github.com/Agumonn/Repoma/wiki/Profiilikuvaukset)
 
 
 
