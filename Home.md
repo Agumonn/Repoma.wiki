@@ -7,8 +7,8 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-
-![](http://images.8tracks.com/cover/i/009/341/954/44854-7887.jpg?rect=0,0,500,500&q=98&fm=jpg&fit=max)
+Customer journey
+![](https://i.imgur.com/nd1XOHh.png)
 
 ### Tiedot
 *[slack](https://jamk-it.slack.com/)
