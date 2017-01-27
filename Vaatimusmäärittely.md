@@ -39,7 +39,7 @@
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-# # Opiskelija
+###Opiskelija
 
 
 Opiskelija Antti
@@ -47,10 +47,10 @@ Opiskelija Antti
 
 Antilla on opinnot loppusuoralla. Kasassa 220 op ja Antti on töissä it-firmassa. Vain ONT puuttuu tutkinnosta. Antti saa hyvän idean ja rupee sen pohjalta rakentamaan ONT:tä
 
-
-### Ryhmä/segmentti:
+#### Ryhmä/segmentti:
 
 Antti on asiakas hän haluaa tutkinto lappusensa
+
 
 
 
