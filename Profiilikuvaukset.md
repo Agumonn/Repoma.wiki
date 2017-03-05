@@ -12,3 +12,13 @@ Antilla on opinnot loppusuoralla. Kasassa 220 op ja Antti on töissä it-firmass
 ### Ryhmä/segmentti:
 
 Antti on asiakas hän haluaa tutkinto lappusensa
+##Koulutusvastaava (KV)
+
+Herra Isohko Herra
+
+![](https://static.ylilauta.org/files/wi/orig/s78xdro4/Tarkin1.jpg)
+
+Ollut Jamkissa ehkä liian pitkään. Ikää tällä herralla on yli 40v joista puolet jamkin palveluksessa. Pettynyt siihen että ONT tehdään vieläkin paperirumbaamalla.
+
+### Ryhmä/segmentti:
+Asiakas?
