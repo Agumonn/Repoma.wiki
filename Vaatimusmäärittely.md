@@ -87,13 +87,15 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+|TV01	|Sovelluksen tulee ilmoittaa toiselle osapuolelle ONT:stä ja siihen liittyvistä kommenteista|
+|TV02	|Sovelluksen tulee ilmoittaa jos tarkastus, kommentointi yms ei tapahdu x ajan kuluessa.|
+|TV03	|Oppilaan tulee antaa vertaisarvioijan tiedot.|
+|TV04	|Oppilaan pitää pystyä muuttamaan vertaisarvioijan tietoja jos jotakin odottamatonta tapahtuu.|
+|TV05	|Vanhan version päälle pitää pystyä lataamaan uusin versio|
+|TV06	|Koulutusvastaavan pitää pystyä tarkastelemaan/muokkaamaan arvioijien tietoja.|
+|TV07	|Opinnäytetyö pitää olla luettavissa verkossa|
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
