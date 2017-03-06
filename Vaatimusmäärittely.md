@@ -103,7 +103,12 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
-
+| Id | Vaatimuksen kuvaus | 
+|:-:|:-:|
+|ETV01	|Sovelluksen pitää toimia kaikilla selaimilla.|
+|ETV02	|Sovelluksen tulee toimia myös muualla kuin vain JAMKin verkossa.|
+|ETV03	|Sovelluksen pitää päästä JAMKin tietokantaan.|
+|ETV04	|Sovelluksen tulee ilmoittaa sähköpostilla oleellisille osapuolille tapahtuvista muutoksista.|
 
 ### Suorituskyky? (Performance)
 
