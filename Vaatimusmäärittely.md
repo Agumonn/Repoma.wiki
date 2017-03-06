@@ -99,7 +99,7 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 |TV07	|Opinnäytetyö pitää olla luettavissa verkossa|
 |TV08	|Koulutusvastaavan pitää pystyä kommentoimaan verkossa luettavaa versiota|
 |TV09	|Koulutusvastaavan hyväksymä version pitää lähettää arvionti linkki arvostelijoille (opiskelija,vertainen,Ohjaajat ja koulutusvastaava|
-
+|TV10| Palveluun kirjaudutaan JAMK tunnuksilla|
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
@@ -124,37 +124,32 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
-| REQ00x | Vaatimus? | Luotettavuus | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| RREQ01 | Pitää pystyä tarkastelemaan vanhoja versioita --> eivät saa kadota palvelusta | 
+| RREQ02 | xx | 
 
 
 ### Tietoturva?
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tietoturva | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | 
+|:-:|:-:|
+| SREQ01 | s-posti linkit eivät saa joutua vääriin käsiin |
+| SREQ02 | Yhteyden tulee olla aina salattu/suojattu | 
+| SREQ03 | xx | 
+
 
 ### Käytettävyys
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus |
+|:-:|:-:|
+| UREQ01 | Vaatimus? | 
+| UREQ02 | Vaatimus? |  
+
 
 
 ## Palvelu MockUp-prototyyppi
