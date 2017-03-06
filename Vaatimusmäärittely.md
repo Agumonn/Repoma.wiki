@@ -97,6 +97,8 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 |TV05	|Vanhan version päälle pitää pystyä lataamaan uusin versio|
 |TV06	|Koulutusvastaavan pitää pystyä tarkastelemaan/muokkaamaan arvioijien tietoja.|
 |TV07	|Opinnäytetyö pitää olla luettavissa verkossa|
+|TV08	|Koulutusvastaavan pitää pystyä kommentoimaan verkossa luettavaa versiota|
+|TV09	|Koulutusvastaavan hyväksymä version pitää lähettää arvionti linkki arvostelijoille (opiskelija,vertainen,Ohjaajat ja koulutusvastaava|
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
