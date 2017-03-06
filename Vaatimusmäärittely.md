@@ -114,11 +114,11 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 
 
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
-| REQ00x | Vaatimus? | Suorituskyky | Kuka vastaa | 
+| Id | Vaatimuksen kuvaus | 
+|:-:|:-:|
+| PREQ01 | Pitää pystyä kirjautumaan aina | 
+| PREQ02 | Pitää pystyä latamaan isoja tiedostoja ~50mt |
+
 
 ### Luotettavuus?
 
