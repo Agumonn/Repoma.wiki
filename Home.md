@@ -7,9 +7,6 @@ Tämä on harjoitustyön etusivu
 #Sähköinen Opinnäytetyö työkalu
 
 
-Customer journey
-![](https://i.imgur.com/nd1XOHh.png)
-
 ### Tiedot
 *[slack](https://jamk-it.slack.com/)
 * Slack agumon/ git agumonn
