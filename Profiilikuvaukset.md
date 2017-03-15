@@ -1,5 +1,5 @@
-#Profiilikuvaukset
-##Opiskelija
+# Profiilikuvaukset
+## Opiskelija
 
 
 Opiskelija Antti
@@ -13,7 +13,7 @@ Antilla on opinnot loppusuoralla. Kasassa 220 op ja Antti on töissä it-firmass
 
 Antti on asiakas hän haluaa tutkinto lappusensa
 
-##Koulutusvastaava (KV)
+## Koulutusvastaava (KV)
 
 Herra Isohko Herra
 
