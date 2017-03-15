@@ -12,6 +12,7 @@ Antilla on opinnot loppusuoralla. Kasassa 220 op ja Antti on töissä it-firmass
 ### Ryhmä/segmentti:
 
 Antti on asiakas hän haluaa tutkinto lappusensa
+
 ##Koulutusvastaava (KV)
 
 Herra Isohko Herra
