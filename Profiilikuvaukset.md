@@ -28,7 +28,7 @@ Asiakas?
 
 Olli Ohjaaja
 
-![](https://static.ylilauta.org/files/wi/orig/s78xdro4/Tarkin1.jpg)
+![](http://420dude.com/images/dude.420/dude-header.png)
 
 
 Olli on kiireinen ohjelmoinnin opettaja joka on tunnettu myös lyhytpintaisuudestaan, joskus onsa näpäyttää oppilasta joka ei ensimmäisellä kerralla tajua, mitä olli yrittää opettaa. Kotona ollilla on kaksi lasta ja vaimo.
