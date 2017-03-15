@@ -36,3 +36,14 @@ Olli on kiireinen ohjelmoinnin opettaja joka on tunnettu myös lyhytpintaisuudes
 
 ### Ryhmä/segmentti:
 Asiakas?
+
+## Uhka palvelulle
+
+Harri Hakkeri
+
+![](http://3.bp.blogspot.com/-uWc7xZtQ5Fw/UGtplVQbwqI/AAAAAAAAASE/S3so95gv0ug/s1600/WordPress-Security.jpg)
+
+Suuttui kun ei saanut omaa ONT tehtyä ja rupesi hyökkämään jamkin palveluja kohtaan.
+
+### Ryhmä/segmentti:
+UHKA
