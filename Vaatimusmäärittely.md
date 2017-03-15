@@ -42,7 +42,6 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
 
-[Sidosryhmät](https://github.com/Agumonn/Repoma/wiki/Sidosryhmät)
 
 [Profiilikuvaukset](https://github.com/Agumonn/Repoma/wiki/Profiilikuvaukset)
 
