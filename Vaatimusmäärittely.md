@@ -77,8 +77,10 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
-
-
+### USE CASE 1
+![](https://github.com/Agumonn/Repoma/blob/master/USE-CASE.jpg)
+### USE CASE 2
+![](https://i.imgur.com/nd1XOHh.png)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
