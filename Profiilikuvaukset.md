@@ -9,9 +9,20 @@ Opiskelija Antti
 
 Antilla on opinnot loppusuoralla. Kasassa 220 op ja Antti on töissä it-firmassa. Vain ONT puuttuu tutkinnosta. Antti saa hyvän idean ja rupee sen pohjalta rakentamaan ONT:tä
 
-### Ryhmä/segmentti:
 
-Antti on asiakas hän haluaa tutkinto lappusensa
+
+
+## VertaisOpiskelija
+
+
+Opiskelija Pentti
+25-vuotias
+
+![](https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRI-MRpYnKyBveWEWnkffIiN3qYsYJztbB7fSJ07KPVw5j08uow)
+
+Pentilla on myös opiskelija.Pentti aloittaa kohta työharjoittleun. 
+
+
 
 ## Koulutusvastaava (KV)
 
@@ -21,8 +32,7 @@ Herra Isohko Herra
 
 Ollut Jamkissa ehkä liian pitkään. Ikää tällä herralla on yli 40v joista puolet jamkin palveluksessa. Pettynyt siihen että ONT tehdään vieläkin paperirumbaamalla.
 
-### Ryhmä/segmentti:
-Asiakas?
+
 
 ## Ohjaaja
 
@@ -34,9 +44,6 @@ Olli Ohjaaja
 Olli on kiireinen ohjelmoinnin opettaja joka on tunnettu myös lyhytpintaisuudestaan, joskus onsa näpäyttää oppilasta joka ei ensimmäisellä kerralla tajua, mitä olli yrittää opettaa. Kotona ollilla on kaksi lasta ja vaimo.
 
 
-### Ryhmä/segmentti:
-Asiakas?
-
 ## Uhka palvelulle
 
 Harri Hakkeri
@@ -45,5 +52,3 @@ Harri Hakkeri
 
 Suuttui kun ei saanut omaa ONT tehtyä ja rupesi hyökkämään jamkin palveluja kohtaan.
 
-### Ryhmä/segmentti:
-UHKA
