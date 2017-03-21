@@ -78,7 +78,7 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 
 ## Yleiset käyttötapaukset (General Use Cases)
 ### USE CASE 1
-![](https://github.com/Agumonn/Repoma/blob/master/USE-CASE.jpg)
+![](https://github.com/Agumonn/Repoma/blob/master/USE-CASE-1.jpg)
 ### USE CASE 2
 ![](https://github.com/Agumonn/Repoma/blob/master/USE-CASE-2.jpg)
 
