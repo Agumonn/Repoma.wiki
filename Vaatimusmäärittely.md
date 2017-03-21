@@ -77,10 +77,20 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
+
+
 ### USE CASE 1
+
+
 ![](https://github.com/Agumonn/Repoma/blob/master/USE-CASE-1.jpg)
+
+
 ### USE CASE 2
+
+
 ![](https://github.com/Agumonn/Repoma/blob/master/USE-CASE-2.jpg)
+
+
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
@@ -106,7 +116,8 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 |ETV01	|Sovelluksen pitää toimia kaikilla selaimilla.|
 |ETV02	|Sovelluksen tulee toimia myös muualla kuin vain JAMKin verkossa.|
 |ETV03	|Sovelluksen pitää päästä JAMKin tietokantaan.|
-|ETV04	|Sovelluksen tulee ilmoittaa sähköpostilla oleellisille osapuolille tapahtuvista muutoksista.|
+|ETV04	|Sovelluksen tulee ilmoittaa sähköpostilla työhön liittyvistä muutoksista.|
+|ETV05|Järjestelmän pitää ilmoittaa muokatuista tiedoista osapuolille joille se kuuluu|
 
 ### Suorituskyky? (Performance)
 
