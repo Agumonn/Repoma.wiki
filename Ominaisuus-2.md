@@ -7,5 +7,5 @@ Arvioinnissa syötetään arvosana ja kommenttikenttään arvostelut/perustelut 
 
 ## Kuva Mockupista
 
-![](https://github.com/Agumonn/Repoma/blob/master/USE-CASE-1.jpg)
+![](https://github.com/Agumonn/Repoma/blob/master/Arvio.JPG)
 
