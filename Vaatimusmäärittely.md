@@ -8,10 +8,10 @@
 * [Sidosryhmäkuva](#sidosryhmäkuva)
 * [Asiakaspolku](#Asiakaspolku)
 * [Yleinen käyttötapaus](#Yleiset käyttötapaukset)
-* [Yleiset toiminnalliset vaatimukset](#Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements))
-* [Yleiset ei-toiminnalliset vaatimukset](#Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements))
+* [Yleiset toiminnalliset vaatimukset](#Palveluun liittyvät toiminnalliset vaatimukset)
+* [Yleiset ei-toiminnalliset vaatimukset](#Palveluun liittyvät ei-toiminnalliset vaatimukset )
 * [Palvelu MockUp](#Palvelu MockUp-prototyyppi)
-* [Tärkeimmät ominaisuudet](#Tärkeimmät tunnistetut ominaisuudet (Features))
+* [Tärkeimmät ominaisuudet](#Tärkeimmät tunnistetut ominaisuudet)
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
