@@ -11,3 +11,7 @@ Kun Oppilas on saanut ONT:stä korjausehdotuksia hän kirjautuu palveluun ja luk
 ![](https://github.com/Agumonn/Repoma/blob/master/Viestinluku.JPG)
 
 
+## USE CASE 
+
+![](https://github.com/Agumonn/Repoma/blob/master/USE-CASE-1.jpg)
+
