@@ -43,6 +43,10 @@ Olli Ohjaaja
 
 Olli on kiireinen ohjelmoinnin opettaja joka on tunnettu myös lyhytpintaisuudestaan, joskus onsa näpäyttää oppilasta joka ei ensimmäisellä kerralla tajua, mitä olli yrittää opettaa. Kotona ollilla on kaksi lasta ja vaimo.
 
+## tilaaja
+TEppo tilaaja
+![](http://www.pngmart.com/files/1/Businessman-PNG.png)
+Tämä mies on se tilaaja
 
 ## Uhka palvelulle
 
