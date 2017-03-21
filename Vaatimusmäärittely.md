@@ -155,7 +155,9 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 [MOCKUP](https://www.fluidui.com/editor/live/livePreview/cF9heFhEZUFVd25hbUIyZm1EdUV0Z3hVRjhaT0gyS1dGTQ==)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
-
+[Ominaisuus 1](https://github.com/Agumonn/Repoma/wiki/Vaatimusmäärittely/ominaisuus-1)
+[Ominaisuus 2](https://github.com/Agumonn/Repoma/wiki/Vaatimusmäärittely/ominaisuus-2)
+[Ominaisuus 3](https://github.com/Agumonn/Repoma/wiki/Vaatimusmäärittely/ominaisuus-3)
 
 
 
