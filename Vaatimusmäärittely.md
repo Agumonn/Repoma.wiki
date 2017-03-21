@@ -152,7 +152,7 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 
 ## Palvelu MockUp-prototyyppi
 
-[](https://www.fluidui.com/editor/live/livePreview/cF9heFhEZUFVd25hbUIyZm1EdUV0Z3hVRjhaT0gyS1dGTQ==)
+[MOCKUP](https://www.fluidui.com/editor/live/livePreview/cF9heFhEZUFVd25hbUIyZm1EdUV0Z3hVRjhaT0gyS1dGTQ==)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
