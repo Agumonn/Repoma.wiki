@@ -13,3 +13,25 @@ Arvioinnissa syötetään arvosana ja kommenttikenttään arvostelut/perustelut 
 
 ![](https://github.com/Agumonn/Repoma/blob/master/USE-CASE-2.jpg)
 
+## Käyttäjätarinat
+
+### Antti Opiskelija
+
+Saa linkin sähköpostiin, että arvioi työsi
+
+### Pentti Opiskelija
+
+Saa linkin sähköpostiin, että arvioi Antin työ
+
+### Koulutusvastaava
+
+Saa linkin sähköpostiin, että arvioi Antin työ
+
+### Ohjaaja 1
+
+Saa linkin sähköpostiin, että arvioi Antin työ
+
+### Ohjaaja 2
+
+Saa linkin sähköpostiin, että arvioi Antin työ
+
