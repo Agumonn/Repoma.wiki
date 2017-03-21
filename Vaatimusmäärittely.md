@@ -67,10 +67,17 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 ### USE CASE 1
 
 
+[USE CASE 1](https://github.com/Agumonn/Repoma/wiki/USE-CASE-1)
+
+
 ![](https://github.com/Agumonn/Repoma/blob/master/USE-CASE-1.jpg)
 
 
 ### USE CASE 2
+
+
+[USE CASE 2](https://github.com/Agumonn/Repoma/wiki/USE-CASE-2)
+
 
 
 ![](https://github.com/Agumonn/Repoma/blob/master/USE-CASE-2.jpg)
