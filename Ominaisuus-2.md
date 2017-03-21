@@ -9,3 +9,7 @@ Arvioinnissa syötetään arvosana ja kommenttikenttään arvostelut/perustelut 
 
 ![](https://github.com/Agumonn/Repoma/blob/master/Arvio.JPG)
 
+## USE CASE
+
+![](https://github.com/Agumonn/Repoma/blob/master/USE-CASE-2.jpg)
+
