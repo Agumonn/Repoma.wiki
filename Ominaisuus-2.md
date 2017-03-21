@@ -1,10 +1,11 @@
-# Muistutus
+# Arviointi
 ## Kuvaus
 
-Järjestelmä ilmoittaa Sähköpostilla opettajalle "Et ole kuitannut viimeisiä muutoksia, jotka oppilas XXXX teki. Mene katsomaan"
+Kun Oppilas on saanut ONT arviointi vaille valmiiksi. Kun Ohjaaja hyväksyy ONT arvioitavaksi tulee sovelluksen lähettää jokaisen arvioijan sähköpostiin viesti "Oppilas XXX ONT on arvioitavissa mene arvioimaan!"
 
-Järjestelmä ilmoittaa Sähköpostilla oppilaalle "Et ole kuitannut viimeistä viestiä, joka sinulle on lähetetty. Mene katsomaan".
+Arvioinnissa syötetään arvosana ja kommenttikenttään arvostelut/perustelut työstä.
 
-## Käyttötapaukset 
+## Kuva Mockupista
 
 ![](https://github.com/Agumonn/Repoma/blob/master/USE-CASE-1.jpg)
+
