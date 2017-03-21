@@ -7,5 +7,5 @@ Järjestelmä ilmoittaa Sähköpostilla oppilaalle "Et ole kuitannut viimeistä 
 
 ## Käyttötapaukset 
 
-[USE CASE]()
+![](https://github.com/Agumonn/Repoma/blob/master/USE-CASE-1.jpg)
 
