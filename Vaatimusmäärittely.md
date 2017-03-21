@@ -61,19 +61,6 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 ![](https://i.imgur.com/nd1XOHh.png)
 
 
-## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
-
-
-
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| GENREQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| GENREQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
@@ -127,20 +114,11 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 |:-:|:-:|
 | PREQ01 | Pitää pystyä kirjautumaan aina | 
 | PREQ02 | Pitää pystyä latamaan isoja tiedostoja ~50mt |
+| PREQ02 | Pitää pystyä tarkastelemaan vanhoja versioita  |
 
-
-### Luotettavuus?
-
-
-
-| Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-| RREQ01 | Pitää pystyä tarkastelemaan vanhoja versioita --> eivät saa kadota palvelusta | 
-| RREQ02 | xx | 
 
 
 ### Tietoturva?
-
 
 
 | Id | Vaatimuksen kuvaus | 
@@ -149,15 +127,6 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 | SREQ02 | Yhteyden tulee olla aina salattu/suojattu | 
 | SREQ03 | xx | 
 
-
-### Käytettävyys
-
-
-
-| Id | Vaatimuksen kuvaus |
-|:-:|:-:|
-| UREQ01 | Vaatimus? | 
-| UREQ02 | Vaatimus? |  
 
 
 
