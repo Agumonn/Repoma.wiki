@@ -5,15 +5,13 @@
 
 * [Asiakastarina](#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset]()
-* [Sidosryhmäkuva]()
-* [Asiakaspolku]()
-* [Yleinen käyttötapaus]()
-* [Yleiset toiminnalliset vaatimukset]()
-* [Yleiset ei-toiminnalliset vaatimukset]()
-* [Palvelu MockUp]()
-* [Tärkeimmät ominaisuudet]()
-* [Julkaisun suunnitelma]()
-* [Palvelun/ohjelmiston arkkitehtuuri]()
+* [Sidosryhmäkuva](#sidosryhmäkuva)
+* [Asiakaspolku](#Asiakaspolku)
+* [Yleinen käyttötapaus](#Yleiset käyttötapaukset)
+* [Yleiset toiminnalliset vaatimukset](#Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements))
+* [Yleiset ei-toiminnalliset vaatimukset](#Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements))
+* [Palvelu MockUp](#Palvelu MockUp-prototyyppi)
+* [Tärkeimmät ominaisuudet](#Tärkeimmät tunnistetut ominaisuudet (Features))
 * [Testaus ja laadunvarmistus]()
 * [Lähteet]()
 
@@ -132,31 +130,23 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 
 ## Palvelu MockUp-prototyyppi
 
+
 [MOCKUP](https://www.fluidui.com/editor/live/livePreview/cF9heFhEZUFVd25hbUIyZm1EdUV0Z3hVRjhaT0gyS1dGTQ==)
 
+
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
+
+
 [Ominaisuus 1](https://github.com/Agumonn/Repoma/wiki/Vaatimusmäärittely/ominaisuus1)
+
+
 [Ominaisuus 2](https://github.com/Agumonn/Repoma/wiki/Vaatimusmäärittely/ominaisuus2)
+
+
 [Ominaisuus 3](https://github.com/Agumonn/Repoma/wiki/Vaatimusmäärittely/ominaisuus3)
 
 
 
-
-
-## Julkaisun suunnitelma
-
-
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
-### Ylläpito (Maintenance)
-
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
 
 # Testauksen vaatimukset (Testing requirements)
 
@@ -170,16 +160,8 @@ ER-kaavio
 ### Dokumentit, standardit ja lähteet
 
 
-
-
 *Lähteet*
 
-| ID | Lähde | Kuvaus | Linkki | 
-|:-:|:-:|:-:|:-:| 
-| Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
-- | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
+
 
 
