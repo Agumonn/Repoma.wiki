@@ -7,7 +7,7 @@
 * [Sidosryhmät ja profiilikuvaukset](#Sidosryhm%C3%A4t-ja-profiilikuvaukset)
 * [Sidosryhmäkuva](#sidosryhmäkuva)
 * [Asiakaspolku](#asiakaspolku-customer-journey)
-* [Yleinen käyttötapaus](#Yleiset)
+* [Yleinen käyttötapaus](#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset](#Palveluun)
 * [Yleiset ei-toiminnalliset vaatimukset](#Palveluun)
 * [Palvelu MockUp](#Palvelu)
