@@ -37,7 +37,7 @@ Aku Karttunen K8522
 Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu palveluun ja submittaa idea ehdotuksen koulutusvastaavalle.  Koulutus vastaava joko hylkää(ja vaatii lisäselvityksen) ,hyväksyy aiheen. Antin aihe hyväksytään. Kuukausi myöhemmin Antti on saanut ONT:n valmiiksi ja lataa uusimman version palveluun. Muutama päivä myöhemmin Antin sähköpostiin kilahtaa viesti, jossa on kerrottu korjattavat kohdat. Antti korjaa virheet/puutteet ja palauttaa korjatun version. Antin viimeinen versio hyväksytään. Antti suorittaa vielä itsearvionnin. Muutama viikkoa myöhemmin Antin Sähköposti kilahtaa ja Antin ONT on suoritettu ja arvioitu.
 
 
-## Sidosryhm%C3%A4t-ja-profiilikuvaukset
+## Sidosryhmät ja profiilikuvaukset
 
 
 
