@@ -13,7 +13,7 @@
 * [Palvelu MockUp](#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](#t%C3%A4rkeimm%C3%A4t-tunnistetut-ominaisuudet-features)
 * [Testaus ja laadunvarmistus](#testauksen-vaatimukset-testing-requirements)
-* [Tunnistetut riskit ja testikohteet] (#tunnistetut-riskit-ja-testikohteet)
+* [Tunnistetut riskit ja testikohteet](#tunnistetut-riskit-ja-testikohteet)
 * [Lähteet]()
 
 ## Johdatus
