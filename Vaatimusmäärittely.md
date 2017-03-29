@@ -145,13 +145,13 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 
-[Ominaisuus 1](https://github.com/Agumonn/Repoma/wiki/Vaatimusmäärittely/ominaisuus1)
+[Ominaisuus 1](https://github.com/Agumonn/Repoma/wiki/Ominaisuus-1)
 
 
-[Ominaisuus 2](https://github.com/Agumonn/Repoma/wiki/Vaatimusmäärittely/ominaisuus2)
+[Ominaisuus 2]https://github.com/Agumonn/Repoma/wiki/Ominaisuus-2)
 
 
-[Ominaisuus 3](https://github.com/Agumonn/Repoma/wiki/Vaatimusmäärittely/ominaisuus3)
+[Ominaisuus 3](https://github.com/Agumonn/Repoma/wiki/Ominaisuus-3)
 
 
 
