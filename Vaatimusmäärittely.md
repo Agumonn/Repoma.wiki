@@ -148,7 +148,7 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 [Ominaisuus 1](https://github.com/Agumonn/Repoma/wiki/Ominaisuus-1)
 
 
-[Ominaisuus 2]https://github.com/Agumonn/Repoma/wiki/Ominaisuus-2)
+[Ominaisuus 2](https://github.com/Agumonn/Repoma/wiki/Ominaisuus-2)
 
 
 [Ominaisuus 3](https://github.com/Agumonn/Repoma/wiki/Ominaisuus-3)
