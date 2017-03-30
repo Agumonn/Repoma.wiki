@@ -8,9 +8,6 @@ Vertaisarvostelija sekä molemmat arvostelijaopettajat arvioivat opinnäytetyön
 
 Prosessi Valmistuneen opinnäytetyön ensimmäinen tarkastus/arviointi. Käyttäjäroolit
 
-Rooli 1 Vertaisarvostelija. Lukuoikeudet.
-
-Rooli 2 Arvostelija 1 ja 2. Luku- ja kirjoitusoikeudet.
 
 Esitiedot/ehdot
 
