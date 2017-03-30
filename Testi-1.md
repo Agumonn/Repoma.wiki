@@ -18,22 +18,23 @@ Testataan ruuhkanhallintaa. Kuinka monta yhtäaikaista kirjautumista järjestelm
 
 Testauksen tarve tulee siitä että palvelulla voi olla monta yhtäaikaista käyttäjää.
 
-### Ruuhkanhallinta
+Ruuhkanhallinta
 
-#### Alkutilanne (Pre-state): Kukaan ei ole kirjautunut sisään.
+## Alkutilanne (Pre-state): Kukaan ei ole kirjautunut sisään.
 
 Palvelun tulee olla pystyssä, mutta irti julkisesta liikenteestä.
 
-#### Testiaskeleet (Test Steps)
+## Testiaskeleet (Test Steps)
 
-#### Askel ja odotettu tulos
+Askel ja odotettu tulos
 
 Laitetaan bottiarmeija kirjautumaan palveluun yhtäaikaisesti ja odotetaan niiden kykenevän kirjautumaan.
-Huomioitava testin aikana
 
-### Kuinka moni kirjautuminen epäonnistuu?
+## Huomioitava testin aikana
 
-#### Testin lopputilanne (End-State)
+Kuinka moni kirjautuminen epäonnistuu?
+
+## Testin lopputilanne (End-State)
 
 Palveluun on kirjautunut sisään x määrä "käyttäjiä"
 
