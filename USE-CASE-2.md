@@ -2,14 +2,14 @@
 
 ## Kuvaus
 
-Opinnäytetyön arviointi.
+### Opinnäytetyön arviointi.
 
 Vertaisarvostelija sekä molemmat arvostelijaopettajat arvioivat opinnäytetyön.
 
 Prosessi Valmistuneen opinnäytetyön ensimmäinen tarkastus/arviointi. Käyttäjäroolit
 
 
-Esitiedot/ehdot
+### Esitiedot/ehdot
 
 Opiskelija on palauttanut muutamaan kertaan korjatun opinnäytetyönsä ja se on nyt arvosanaa vaille valmis. Vertaisarvostelija sekä opettaja-arvostelijat käyvät opinnäytetyön läpi ja kirjaavat arvosanansa.
 
@@ -19,7 +19,7 @@ P1 Kirjattaessa arvosanaa tapahtuu jokin virhe. Järjestelmä ilmoittaa että ar
 
 Opinnäytetyön arvostellaan ja lopullinen arvosana kirjataan järjestelmään.
 
-Käyttötiheys
+### Käyttötiheys
 
 Täydellisessä maailmassa tämä prosessi käydään läpi kerran.
 
