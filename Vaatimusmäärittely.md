@@ -7,6 +7,7 @@
 * [Sidosryhmät ja profiilikuvaukset](#sidosryhm%C3%A4t-ja-profiilikuvaukset)
 * [Sidosryhmäkuva](#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Asiakaspolku](#asiakaspolku-customer-journey)
+* [Touchpoint](#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus](#yleiset-k%C3%A4ytt%C3%B6tapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset](#palveluun-liittyv%C3%A4t-ei-toiminnalliset-vaatimukset-non-functional-requirements)
@@ -59,6 +60,9 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 ![](https://i.imgur.com/nd1XOHh.png)
 
 
+## Touchpoint
+
+![](https://github.com/Agumonn/Repoma/blob/master/touchpoint.JPG?raw=true)
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
