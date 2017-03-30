@@ -95,7 +95,7 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 |TV02	|Sovelluksen tulee ilmoittaa jos tarkastus, kommentointi yms ei tapahdu x ajan kuluessa.|
 |TV03	|Oppilaan tulee antaa vertaisarvioijan tiedot.|
 |TV04	|Oppilaan pitää pystyä muuttamaan vertaisarvioijan tietoja jos jotakin odottamatonta tapahtuu.|
-|TV05	|Vanhan version päälle pitää pystyä lataamaan uusin versio|
+|TV05	|Vanhan version päälle pitää pystyä lataamaan uusin versio/pitää pystyä poistamaan vanha|
 |TV06	|Koulutusvastaavan pitää pystyä tarkastelemaan/muokkaamaan arvioijien tietoja.|
 |TV07	|Opinnäytetyö pitää olla luettavissa verkossa|
 |TV08	|Koulutusvastaavan pitää pystyä kommentoimaan verkossa luettavaa versiota|
@@ -156,20 +156,16 @@ Antti opiskelija on keksinyt aiheen Opinnäytetyötä varten. Otto kirjautuu pal
 
 
 
-# Testauksen vaatimukset (Testing requirements)
+## Testauksen vaatimukset (Testing requirements)
+
 
 ### Testattavuus
 
 
-
-# Tunnistetut riskit ja testikohteet
-
-
-### Dokumentit, standardit ja lähteet
-
-
-*Lähteet*
-
-
-
-
+|ID|Vaatimuksen kuvaus|
+|:-:|:-:|
+|SK1|[Ruuhkanhallinta](https://github.com/Agumonn/Repoma/wiki/Testi-1)|
+|ETV01|[Selaimet](https://github.com/Agumonn/Repoma/wiki/Testi-2)|
+|TV01|[Kuittaus](https://github.com/Agumonn/Repoma/wiki/Testi-3)|
+|TV04|[Tietojen muuttaminen](https://github.com/Agumonn/Repoma/wiki/Testi-4)|
+|TV05|[ONT poisto](https://github.com/Agumonn/Repoma/wiki/Testi-5)|
