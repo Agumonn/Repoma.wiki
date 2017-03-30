@@ -1,4 +1,4 @@
-#Testitapaus ID : TCID1236
+# Testitapaus ID : TCID1236
 
 Testitapauksen suunnittelija: Karttunen Aku
 
