@@ -1,9 +1,12 @@
 # Testitapaus ID : TCID1234
 
 Testitapauksen suunnittelija: Karttunen Aku
+
 Testitapauksen hyväksyjä: xx
+
 Luontipvm : 30.03.2017
-Päivityshistoria
+
+## Päivityshistoria
 
 versio 0.1 - 30.03.2017 Karttunen Aku - Testitapaus luotu
 
